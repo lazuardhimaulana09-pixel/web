@@ -46,7 +46,7 @@
 ```text
 ├── index.html                                 # Halaman utama portofolio (NOC & Cyber-Ops)
 ├── cv.html                                    # Berkas Curriculum Vitae (Print / Save PDF Ready)
-├── foto.webp                                  # Foto profil avatar resmi
+├── 3X4.jpeg                                   # Foto profil avatar resmi
 ├── favicon.png                                # Favicon logo resolusi tinggi
 ├── favicon.ico                                # Favicon standar browser
 ├── assets/
